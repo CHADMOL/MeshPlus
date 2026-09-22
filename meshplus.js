@@ -6,7 +6,7 @@ MESHPLUS_DEFAULT_USER = {
 };
 
 let meshPlusSettings = {
-  baseUrl: "https://mesh.greta73-74.fr/",
+  baseUrl: "https://meshurl/",
   users: [MESHPLUS_DEFAULT_USER],
   selectedUserId: MESHPLUS_DEFAULT_USER.id
 };
